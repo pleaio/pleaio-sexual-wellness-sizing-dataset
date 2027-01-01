@@ -1,0 +1,9 @@
+table_id,table_title,erect_circumference_in,erect_circumference_mm,cylinder_inner_diameter_mm,cylinder_inner_diameter_in,working_vacuum_inHg,working_vacuum_mmHg,never_above_inHg,never_above_mmHg,session_rule
+3,Pump cylinder diameter and pressure,4.0,102,39,1.52,3-5,76-127,7,178,"Sets of 5 minutes, fully released between sets, 15-20 minutes total; ring goes on after the last set, never before"
+3,Pump cylinder diameter and pressure,4.5,114,43,1.68,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,5.0,127,47,1.84,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,5.5,140,51,2.00,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,6.0,152,55,2.16,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,6.5,165,59,2.32,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,7.0,178,63,2.48,3-5,76-127,7,178,"Same session rule"
+3,Pump cylinder diameter and pressure,7.5,190,67,2.64,3-5,76-127,7,178,"Same session rule"
