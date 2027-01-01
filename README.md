@@ -1,7 +1,8 @@
 # Measurement reference: four fit and limit tables (Pleaio Open Data)
 
-Version 2.1.0 — reviewed 1 January 2027 (version 1.0 was 31 December 2026; 2.0.0 and 2.1.0 are both
-dated 1 January 2027, and 2.1 adds only the mirror table below — no number in any table changed).
+Version 2.2.0 — 2 January 2027. (1.0 was 31 December 2026; 2.0.0 and 2.1.0 were both 1 January 2027;
+2.1.0 added the mirror table, 2.2.0 adds the seventh copy and points the citation at the
+all-versions DOI. No number in any table has changed since 2.0.0.)
 Publisher: Pleaio (pleaio.com). Contact: data@pleaio.com.
 
 This deposit contains the four tables Pleaio quotes when answering fit questions in the sex-toy
@@ -20,14 +21,15 @@ not vendor specifications, and no manufacturer has reviewed them.
 
 ## Where these eight files live
 
-Six live copies, same eight files in each. Two of them mint a DOI of their own; the rest are
+Seven copies, same eight files in each. Three of them mint a DOI of their own; the rest are
 repositories, which is what makes the set citable from a paper, a notebook and a plain download
 link without asking anyone to sign in.
 
 | Mirror | Copy | Identifier | Why it is there |
 | --- | --- | --- | --- |
-| Zenodo | https://zenodo.org/records/25857679 | DOI `10.5281/zenodo.25857679` (concept `10.5281/zenodo.25857678`) | Version of record. Published 1 January 2027, eight files, CC BY 4.0. |
+| Zenodo | https://zenodo.org/records/25857679 | DOI `10.5281/zenodo.25857678` (all versions; always resolves to the latest), version DOI printed on the record | Version of record. Eight files, CC BY 4.0. |
 | figshare | https://figshare.com/articles/dataset/Pleaio_Sexual_Wellness_Sizing_Dataset_v2_0_four_fit_and_wear-time_tables_for_sex-toy_sizing/35535406 | DOI `10.6084/m9.figshare.35535406` | Same bytes, second DOI, registered against the Zenodo DOI as *Is identical to*. |
+| Mendeley Data | https://data.mendeley.com/datasets/x8vhm4r8bm | DOI `10.17632/x8vhm4r8bm.1` | Third DOI, indexed by Elsevier's Data Search alongside the journal literature. Submitted 2 January 2027 and in moderation at the time of writing, so the DOI is reserved rather than active. |
 | Kaggle | https://www.kaggle.com/datasets/pleaioeditorialteam/pleaio-sexual-wellness-sizing-dataset-v2-0 | no DOI | Reaches readers who work in notebooks rather than in a browser. |
 | GitLab | https://gitlab.com/pleaio-open-data/pleaio-sexual-wellness-sizing-dataset | no DOI | Git history, so a revision of a table can be diffed rather than trusted. |
 | GitHub | https://github.com/pleaio/pleaio-sexual-wellness-sizing-dataset | no DOI | Git history plus an issue tracker for corrections. |
@@ -38,9 +40,10 @@ from 1 February 2027 and takes no new deposits, so a copy there would fossilise.
 Data Community was retired on 13 July 2026 and its community datasets were deleted, so an account
 there can no longer host anything public. Neither omission is a missing link to be filled later.
 
-The CSV bytes are identical across all six. This README is not yet: the Zenodo and Kaggle copies
-still carry the 2.0.0 revision, which differs from this one only in the absence of the table above.
-That is a cosmetic lag, not a data difference, and it closes at the next versioned deposit.
+The CSV bytes are identical across all seven. This README is not yet: the Kaggle and Hugging Face
+copies still carry the 2.1.0 and 2.0.0 revisions respectively; the GitLab copy carries 2.2.0 and the
+GitHub copy 2.2.0. The difference between the revisions is the length of the mirror table, never a
+number. That is a cosmetic lag, not a data difference, and it closes at the next versioned deposit.
 
 ## Method
 
@@ -87,10 +90,11 @@ from the geometric diameter. Everything is dated in the page changelog; nothing 
 
 ## Citation
 
-Pleaio, "Measurement reference: the four tables", Open Data, version 2.0, reviewed 1 January 2027,
-https://pleaio.com/pages/open-data#measuring. DOI: 10.5281/zenodo.25857679 (https://doi.org/10.5281/zenodo.25857679).
-The figshare copy of the same files carries its own DOI, 10.6084/m9.figshare.35535406; cite either,
-both resolve, and Zenodo is the version of record.
+Pleaio Editorial Team, "Pleaio Open Data: sizing and wear-time measurement tables for sex toys and cock
+rings", version 2.2.0, 2 January 2027, https://pleaio.com/pages/open-data#measuring.
+DOI: 10.5281/zenodo.25857678 (https://doi.org/10.5281/zenodo.25857678) — the all-versions DOI, which
+always resolves to the latest version. The same files also carry 10.6084/m9.figshare.35535406 and,
+once moderation closes, 10.17632/x8vhm4r8bm.1. Cite any one; all resolve; Zenodo is the version of record.
 
 ## Licence
 
@@ -99,14 +103,15 @@ appears on the page — but the licence grants it anyway.
 
 ## Zenodo deposit
 
-Published 1 January 2027: https://zenodo.org/records/25857679 — DOI 10.5281/zenodo.25857679. Eight files, CC BY 4.0, resource type Dataset, creator "Pleaio Editorial Team".
+https://zenodo.org/records/25857679 — all-versions DOI 10.5281/zenodo.25857678. Eight files, CC BY 4.0,
+resource type Dataset, creator "Pleaio Editorial Team".
 
 ### Metadata as deposited
 
 - **Title:** Pleaio Open Data: sizing and wear-time measurement tables for sex toys and cock rings
 - **Resource type:** Dataset
-- **Publication date:** 2027-01-01
-- **Version:** 2.0.0
+- **Publication date:** 2027-01-02
+- **Version:** 2.2.0
 - **Creators:** Pleaio Editorial Team (Organization), Pleaio, https://pleaio.com, data@pleaio.com
 - **Description:** Four derived reference tables used to answer fit questions in the sex-toy category:
   cock ring inner diameter by measured circumference, material and stretch allowance; chastity base
@@ -114,28 +119,39 @@ Published 1 January 2027: https://zenodo.org/records/25857679 — DOI 10.5281/ze
   stop signs. Each table states its measurement protocol, its allowance, its rounding rule and the
   physical check that catches a wrong answer, so a reader can recompute any row. Derived figures, not
   vendor specifications. Version 2 corrected the rigid cock ring column, which had run below the
-  measured diameter. Reviewed 1 January 2027.
+  measured diameter. Reviewed 1 January 2027; the 2.1.0 and 2.2.0 revisions only extend the mirror list.
 - **Keywords:** sex toy sizing; cock ring size; chastity sizing; pump cylinder sizing; measurement
   reference; consumer safety; open data
 - **License:** CC BY 4.0
 - **Related identifiers:** https://pleaio.com/pages/open-data (is supplemented by) ;
-  https://pleaio.com/blogs/advice/penis-ring-sizing (is supplemented by)
+  https://pleaio.com/blogs/advice/penis-ring-sizing (is supplemented by) ;
+  https://doi.org/10.6084/m9.figshare.35535406 (is identical to) ;
+  https://doi.org/10.17632/x8vhm4r8bm.1 (is identical to)
 - **Contributors / contact:** data@pleaio.com
 
-## DOI in use on the site (applied 2027-01-01)
+## Changelog of this README
+
+- 1.0.0, 31 December 2026 — first deposit, five files.
+- 2.0.0, 1 January 2027 — table 1 rigid column corrected; `recompute-check-table1.csv` added.
+- 2.1.0, 1 January 2027 — mirror table added (six copies), no number changed.
+- 2.2.0, 2 January 2027 — seventh copy (Mendeley Data, DOI 10.17632/x8vhm4r8bm.1) and citation moved to
+  the all-versions DOI, no number changed.
+
+## DOI in use on the site (applied 2027-01-01, extended 2027-01-02)
 
 The DOI is live in these places, so a citation can be checked rather than promised:
 
-1. `/pages/open-data` — the "How to cite these tables" block now carries the DOI, followed by a paragraph explaining what the deposit fixes and what the page does not.
-2. `/pages/open-data` JSON-LD — the `Dataset` node now has `identifier` (PropertyValue, propertyID DOI), `sameAs` (Zenodo record and doi.org), `version` 2.0 and `datePublished` 2027-01-01. The node now lists eight `sameAs` targets, covering all six copies above and both DOIs.
-3. `/pages/open-data` changelog — dated entries at the top of the list record the deposit and, most recently, the sixth copy with its own DOI.
-4. `/pages/ai-summary` — a "Dataset DOI" bullet and six machine-readable entry points, one per copy.
-5. Five advice guides that quote these numbers carry a `Dataset:` line with the DOI: cock ring sizing, cock rings, chastity devices, penis pumps, vibrating cock rings.
+1. `/pages/open-data` — the "How to cite these tables" block carries the DOI, followed by a paragraph explaining what the deposit fixes and what the page does not.
+2. `/pages/open-data` JSON-LD — the `Dataset` node has `identifier` (PropertyValue, propertyID DOI), `sameAs` (Zenodo record and doi.org), `version` and `datePublished`. The node lists every copy and every DOI as `sameAs`.
+3. `/pages/open-data` changelog — dated entries at the top of the list record the deposit and each additional copy with its own DOI.
+4. `/pages/ai-summary` — a "Dataset DOI" bullet and machine-readable entry points, one per copy.
+5. `/pages/fit-and-size-reference` — the reader-facing page built from these tables carries the same two DOIs and the mirror list in its citation block and in its `Dataset` JSON-LD.
+6. Five advice guides that quote these numbers carry a `Dataset:` line with the DOI: cock ring sizing, cock rings, chastity devices, penis pumps, vibrating cock rings.
 
 ## JSON-LD as published
 
 ```json
-{"@type":"Dataset","version":"2.0","datePublished":"2027-01-01","identifier":[{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.25857679"},{"@type":"PropertyValue","propertyID":"DOI","value":"10.6084/m9.figshare.35535406"}],"sameAs":["https://zenodo.org/records/25857679","https://doi.org/10.5281/zenodo.25857679","https://figshare.com/articles/dataset/Pleaio_Sexual_Wellness_Sizing_Dataset_v2_0_four_fit_and_wear-time_tables_for_sex-toy_sizing/35535406","https://doi.org/10.6084/m9.figshare.35535406","https://www.kaggle.com/datasets/pleaioeditorialteam/pleaio-sexual-wellness-sizing-dataset-v2-0","https://gitlab.com/pleaio-open-data/pleaio-sexual-wellness-sizing-dataset","https://github.com/pleaio/pleaio-sexual-wellness-sizing-dataset","https://huggingface.co/datasets/pleaio/pleaio-sexual-wellness-sizing-dataset"]}
+{"@type":"Dataset","version":"2.2.0","datePublished":"2027-01-02","identifier":[{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.25857678"},{"@type":"PropertyValue","propertyID":"DOI","value":"10.6084/m9.figshare.35535406"},{"@type":"PropertyValue","propertyID":"DOI","value":"10.17632/x8vhm4r8bm.1"}],"sameAs":["https://zenodo.org/records/25857679","https://doi.org/10.5281/zenodo.25857678","https://figshare.com/articles/dataset/Pleaio_Sexual_Wellness_Sizing_Dataset_v2_0_four_fit_and_wear-time_tables_for_sex-toy_sizing/35535406","https://doi.org/10.6084/m9.figshare.35535406","https://data.mendeley.com/datasets/x8vhm4r8bm","https://doi.org/10.17632/x8vhm4r8bm.1","https://www.kaggle.com/datasets/pleaioeditorialteam/pleaio-sexual-wellness-sizing-dataset-v2-0","https://gitlab.com/pleaio-open-data/pleaio-sexual-wellness-sizing-dataset","https://github.com/pleaio/pleaio-sexual-wellness-sizing-dataset","https://huggingface.co/datasets/pleaio/pleaio-sexual-wellness-sizing-dataset"]}
 ```
 
 See `/pages/open-data` for the full node; the fields above are what the deposits added.
