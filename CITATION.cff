@@ -1,0 +1,32 @@
+CITATION.cff
+============
+cff-version: 1.2.0
+message: "If you cite these tables, please use the versioned DOI below."
+title: "Pleaio Open Data: sizing and wear-time measurement tables for sex toys and cock rings"
+version: 2.0.0
+date-released: 2027-01-01
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25857679"
+url: "https://doi.org/10.5281/zenodo.25857679"
+repository-code: "https://pleaio.com/pages/open-data"
+keywords:
+  - sex toy sizing
+  - cock ring sizing
+  - body-safe materials
+  - measurement methodology
+  - adult retail catalog
+abstract: "Four measurement tables (cock rings, chastity devices, penis pumps, wear time) computed from a published method: three girth measurements at full erection, median, divided by 3.14, then rounded by material rule (silicone to nearest whole mm, rigid always rounded up). Includes a 27-category coverage table separating shelf badge counts from unique titles."
+authors:
+  - family-names: "Pleaio Editorial Team"
+    name: "Pleaio Editorial Team"
+    email: "data@pleaio.com"
+    affiliation: "Pleaio"
+preferred-citation:
+  type: dataset
+  title: "Pleaio Open Data: sizing and wear-time measurement tables"
+  year: 2027
+  publisher:
+    name: "Pleaio"
+  doi: "10.5281/zenodo.25857679"
+  url: "https://doi.org/10.5281/zenodo.25857679"
+  license: "CC-BY-4.0"
