@@ -1,0 +1,9 @@
+table_id,table_title,erect_circumference_in,erect_circumference_mm,measured_diameter_mm,measured_diameter_in,silicone_id_mm,silicone_id_in,rigid_id_mm,rigid_id_in,allowance_applied
+1,Cock ring inner diameter,4.0,102,32.5,1.28,28,1.10,33,1.30,"silicone 15 percent off the measured diameter, nearest mm; rigid is the measured diameter rounded up"
+1,Cock ring inner diameter,4.5,114,36.3,1.43,31,1.22,37,1.46,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,5.0,127,40.4,1.59,34,1.34,41,1.61,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,5.5,140,44.6,1.76,38,1.50,45,1.77,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,6.0,152,48.4,1.91,41,1.61,49,1.93,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,6.5,165,52.5,2.07,45,1.77,53,2.09,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,7.0,178,56.7,2.23,48,1.89,57,2.24,"silicone 15 percent off, nearest mm; rigid rounded up"
+1,Cock ring inner diameter,7.5,190,60.5,2.38,51,2.01,61,2.40,"silicone 15 percent off, nearest mm; rigid rounded up"
