@@ -1,0 +1,13 @@
+row_id,circumference_in,circumference_mm,measured_diameter_mm,measured_diameter_in,silicone_raw_mm,silicone_published_mm,silicone_rounding,rigid_raw_mm,rigid_published_mm,rigid_rounding,verdict
+R1,4.0,102,32.48,1.28,27.6,28,nearest,32.5,33,up,PASS
+R2,4.5,114,36.31,1.43,30.9,31,nearest,36.3,37,up,PASS
+R3,5.0,127,40.45,1.59,34.4,34,nearest,40.4,41,up,PASS
+R4,5.5,140,44.59,1.76,37.9,38,nearest,44.6,45,up,PASS
+R5,6.0,152,48.41,1.91,41.1,41,nearest,48.4,49,up,PASS
+R6,6.5,165,52.55,2.07,44.7,45,nearest,52.5,53,up,PASS
+R7,7.0,178,56.69,2.23,48.2,48,nearest,56.7,57,up,PASS
+R8,7.5,190,60.51,2.38,51.4,51,nearest,60.5,61,up,PASS
+superceded_v1_R1,4.0,102,32.48,1.28,27.6,29,v1 had +1 to +2 mm,32.5,29,v1 ran 3 mm under diameter,FAIL_v1
+superceded_v1_R3,5.0,127,40.45,1.59,34.4,35,v1 had +1,40.4,36,v1 ran 4 mm under diameter,FAIL_v1
+superceded_v1_R5,6.0,152,48.41,1.91,41.1,42,v1 had +1,48.4,44,v1 ran 4 mm under diameter,FAIL_v1
+superceded_v1_R8,7.5,190,60.51,2.38,51.4,53,v1 had +2,60.5,55,v1 ran 6 mm under diameter,FAIL_v1
